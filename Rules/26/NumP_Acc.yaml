@@ -1,0 +1,71 @@
+ExampleName: NUMP_Acc
+
+Priority: 1
+
+SubExamples:
+
+    - SubExample:
+        Name: NumH_Gov
+
+        Participants:
+          - Obligatory: num, np
+
+        Items:
+          - E: num
+            Morph: NUM, Case=Acc
+            Lex: дъва|трие|четыре|пять|шесть|семь|восмь|осмь|десять
+          - F: np
+            Morph: Case=Gen
+
+        Links:
+            - E, F: any
+
+    - SubExample:
+        Name: NumD_Gov
+
+        Participants:
+          - Obligatory: num, np
+
+        Items:
+          - E: num
+            Morph: NUM, Case=Acc
+            LexNonHead: дъва|трие|четыре|пять|шесть|семь|восмь|осмь|десять
+          - F: np
+            Morph: Case=Gen
+
+        Links:
+            - F, E: any
+
+
+    - SubExample:
+        Name: NumH_Conc
+
+        Participants:
+          - Obligatory: num, np
+
+        Items:
+          - E: num
+            Morph: NUM, Case=Acc
+            Lex: дъва|трие|четыре|пять|шесть|семь|восмь|осмь|десять
+          - F: np
+            Morph: Case=Acc
+
+        Links:
+            - E, F: any
+
+    - SubExample:
+        Name: NumD_Conc
+
+        Participants:
+          - Obligatory: num, np
+
+        Items:
+          - E: num
+            Morph: NUM, Case=Acc
+            LexNonHead: дъва|трие|четыре|пять|шесть|семь|восмь|осмь|десять
+          - F: np
+            Morph: Case=Acc
+
+        Links:
+            - F, E: any
+
